@@ -55,20 +55,6 @@ is new versus the pre-existing starting point.
 
 District dashboard (clickable school map, per-classroom ratings):
 
-![District dashboard](screenshots/classroom-dashboard.png)
-
-Monthly PAC grid — green predicted ON, red predicted OFF, blue/purple borders mark trial days:
-
-![Monthly PAC grid](screenshots/classroom-grid.png)
-
-Trial-day check — ACH per room, PAC OFF vs ON (median view):
-
-![ACH per room, trial OFF vs ON](screenshots/classroom-boxplot.png)
-
-## Screenshots
-
-District dashboard (clickable school map, per-classroom ratings):
-
 ![District dashboard](src/screenshots/classroom-dashboard.png)
 
 Monthly PAC grid — green predicted ON, red predicted OFF, blue/purple borders mark trial days:
